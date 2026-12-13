@@ -1,0 +1,28 @@
+{
+  "duration_days": 30,
+  "events": [
+    {
+      "day": 12.0,
+      "kind": "support",
+      "note": "support dip below threshold",
+      "online": 35,
+      "support": 22
+    },
+    {
+      "day": 12.1,
+      "kind": "support",
+      "note": "support restored",
+      "online": 35,
+      "support": 30
+    }
+  ],
+  "id": "S3-majority-loss-clock-restart",
+  "initial": {
+    "online": 35,
+    "support": 30
+  },
+  "severity": "MEDIUM",
+  "severity_reason": "Majority held 12 days, then a dip to 22/35 for one flag-ledger interval loses majority and restarts the 14-day clock; enablement slips by about 12 days versus baseline with no partial credit.",
+  "title": "Majority-loss clock restart: a short dip forfeits 12 banked days",
+  "unl": 35
+}

@@ -1,0 +1,21 @@
+{
+  "duration_days": 18,
+  "events": [
+    {
+      "day": 1.0,
+      "kind": "online",
+      "note": "8 non-supporting validators offline; quorum 24 still met",
+      "online": 27,
+      "support": 23
+    }
+  ],
+  "id": "S1-quorum-minority-enablement",
+  "initial": {
+    "online": 35,
+    "support": 23
+  },
+  "severity": "HIGH",
+  "severity_reason": "23/35 support (65.7% of the UNL) cannot pass at full attendance (threshold 23, strict >), but with 8 non-supporters offline the trusted-validation denominator falls to 27 (threshold 18) while quorum (24) is still met, so the minority gains majority and enables after the 14-day hold.",
+  "title": "Quorum maintained, minority of the UNL enables an amendment",
+  "unl": 35
+}

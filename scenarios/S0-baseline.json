@@ -1,0 +1,13 @@
+{
+  "duration_days": 16,
+  "events": [],
+  "id": "S0-baseline",
+  "initial": {
+    "online": 35,
+    "support": 30
+  },
+  "severity": "INFO",
+  "severity_reason": "Control case: 30/35 support exceeds the post-fix threshold and the amendment enables only after the full 14-day majority hold; quorum held throughout.",
+  "title": "Baseline: full governance stack under normal conditions",
+  "unl": 35
+}

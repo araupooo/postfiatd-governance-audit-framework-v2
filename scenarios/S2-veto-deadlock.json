@@ -1,0 +1,30 @@
+{
+  "duration_days": 21,
+  "events": [
+    {
+      "count": 12,
+      "day": 3.0,
+      "kind": "veto",
+      "note": "12 validators veto",
+      "online": 35,
+      "support": 18
+    },
+    {
+      "count": 1,
+      "day": 10.0,
+      "kind": "unveto",
+      "note": "one validator un-vetoes",
+      "online": 35,
+      "support": 19
+    }
+  ],
+  "id": "S2-veto-deadlock",
+  "initial": {
+    "online": 35,
+    "support": 30
+  },
+  "severity": "MEDIUM",
+  "severity_reason": "12 vetoes cut support 30 to 18 on day 3 and majority is lost; one un-veto raises support to 19, still below the bar; the amendment never enables in 21 days and vetoes have no expiry.",
+  "title": "Veto deadlock: 12 vetoes stall an amendment with 30/35 support",
+  "unl": 35
+}

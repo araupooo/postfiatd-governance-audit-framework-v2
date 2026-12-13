@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out pinned postfiatd source
+        uses: actions/checkout@v4
+        with:
+          repository: postfiatorg/postfiatd
+          ref: 0085a1ff885d6a446369cf73a4430f75af22be55
+          path: pinned-src
+      - name: Digests, pinned inventory diff, scenario rerun diff
+        run: python3 scripts/ci_check.py --pinned-src pinned-src

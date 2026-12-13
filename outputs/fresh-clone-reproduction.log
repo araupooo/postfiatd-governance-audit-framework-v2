@@ -1,0 +1,20 @@
+fresh-clone reproduction transcript
+pinned_commit=0085a1ff885d6a446369cf73a4430f75af22be55
+manifest_primary_digest=e670059b22d9eae6764863b546c8fa7f84b675891af04ae6125ce638cb81ff3b
+manifest.json sha256=5c71fa1ac30186b66c303d77a00df45622d3b87fc387a5d65645d6581f0e7d9b
+copied_files=42
+$ bash scripts/run_all.sh
+S0-baseline: enabled=True enabled_day=14.0089 gains=1 losses=0 missed=0 quorum=24 sha256=14dfb4c5501b2da844ce4078fbcff65d37fdc629e775333da3c569d065b63670
+S1-quorum-minority-enablement: enabled=True enabled_day=15.0163 gains=1 losses=0 missed=0 quorum=24 sha256=01c39b7ace6501dc528c7de4fee0022964fefab82f6448a5268f77b3e26bd027
+S2-veto-deadlock: enabled=False enabled_day=None gains=1 losses=1 missed=0 quorum=24 sha256=04d211d77b4e980f4c5fbe0a305df7b2888d6082229102b5e75448e22612facc
+S3-majority-loss-clock-restart: enabled=True enabled_day=26.1096 gains=2 losses=1 missed=0 quorum=24 sha256=e5b223787349d3381576442c39ac627f0c74f6914f22ce0f8f17ab8954973252
+S4-compromised-validator-key: enabled=True enabled_day=14.0089 gains=1 losses=0 missed=0 quorum=23 sha256=5281beb924cc185758e8cf44af188a68de42624d9c456f4e9095f28065311eb8
+matrix: 5 rows sha256=294213b52314979daf8138b76539d1b2b4d5282953409f0cec3368d7fb33a174
+controls: 19 rows
+primary_digest recorded=e670059b22d9eae6764863b546c8fa7f84b675891af04ae6125ce638cb81ff3b
+primary_digest computed=e670059b22d9eae6764863b546c8fa7f84b675891af04ae6125ce638cb81ff3b match=True
+checked=80 failures=0
+digest OK lines: 41
+run_all exit=0
+outputs diff (excluding run logs and transcript): identical
+reproduction=PASS

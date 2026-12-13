@@ -1,0 +1,173 @@
+[
+  {
+    "domain": "amendment",
+    "id": "C00",
+    "label": "SIMULATED",
+    "measurement": "S0 threshold 23 at 35 validations, 30 support passes; S1 23 support does not pass at 35 validations but passes at 27 (threshold 18) and enables day 15.0163.",
+    "name": "post-fix 67% amendment threshold, strict >",
+    "source": "include/xrpl/protocol/SystemParameters.h:83-88; src/xrpld/app/misc/detail/AmendmentTable.cpp:325-341,359-377",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "amendment",
+    "id": "C01",
+    "label": "SIMULATED",
+    "measurement": "S0 enabled day 14.0089; S3 held [12.0059] days then lost majority, enabled day 26.1096 (banked days forfeited). Operator override floor 15 minutes: src/xrpld/core/detail/Config.cpp:895-899 (OBSERVED, not simulated).",
+    "name": "14-day majority hold, restart on majority loss",
+    "source": "include/xrpl/protocol/SystemParameters.h:88; src/xrpld/core/Config.h:247-248; src/xrpld/app/misc/detail/AmendmentTable.cpp:884-924",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "amendment",
+    "id": "C02",
+    "label": "SIMULATED",
+    "measurement": "S0 evaluated 1352 flag ledgers over 16 virtual days.",
+    "name": "flag-ledger voting cadence (256 ledgers)",
+    "source": "src/xrpld/app/ledger/Ledger.h:426-429",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "amendment",
+    "id": "C03",
+    "label": "SIMULATED",
+    "measurement": "S2 12 vetoes, 1 un-veto, enabled=False over 21 days.",
+    "name": "veto / un-veto persistence",
+    "source": "src/xrpld/app/misc/detail/AmendmentTable.cpp:600-624,735-759",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "amendment",
+    "id": "C04",
+    "label": "OBSERVED",
+    "measurement": "Source comment and down-vote handling read at the pinned commit; not separately simulated.",
+    "name": "unknown amendment effectively vetoed",
+    "source": "src/xrpld/app/misc/detail/AmendmentTable.cpp:646-649",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "amendment",
+    "id": "C05",
+    "label": "OBSERVED",
+    "measurement": "DefaultYes auto-votes (67% activation); DefaultNo requires explicit configuration. Read at the pinned commit; not separately simulated.",
+    "name": "DefaultYes / DefaultNo vote behaviour",
+    "source": "docs/AmendmentDevelopment.md:75-91",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "validator",
+    "id": "C06",
+    "label": "SIMULATED",
+    "measurement": "Quorum 24 at UNL 35; S1 min quorum margin 3 (27 online), 0 ledgers missed; S4 quorum 23 at UNL 34.",
+    "name": "67% validation quorum with 60% absolute floor",
+    "source": "src/xrpld/app/misc/detail/ValidatorList.cpp:1898-1934",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "validator",
+    "id": "C07",
+    "label": "OBSERVED",
+    "measurement": "calculateQuorum returns size_t max when unavailable publishers reach the error threshold. Read at the pinned commit; publisher churn not simulated in this pack.",
+    "name": "quorum disabled when too many publishers unavailable",
+    "source": "src/xrpld/app/misc/detail/ValidatorList.cpp:1859-1896",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "validator",
+    "id": "C08",
+    "label": "OBSERVED",
+    "measurement": "Threshold computation read at the pinned commit; not separately simulated.",
+    "name": "publisher listThreshold (1 if <3 publishers, else N/2+1)",
+    "source": "src/xrpld/app/misc/detail/ValidatorList.cpp:197-215",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "validator",
+    "id": "C09",
+    "label": "SIMULATED",
+    "measurement": "S4 1 rotation (sequence 1 to 2), 0 ledgers missed.",
+    "name": "manifest rotation by higher sequence",
+    "source": "src/xrpld/app/misc/Manifest.h:66-77",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "validator",
+    "id": "C10",
+    "label": "SIMULATED",
+    "measurement": "S4 1 revocation; UNL 35 to 34, quorum 24 to 23.",
+    "name": "master-key revocation (sequence 0xFFFFFFFF)",
+    "source": "src/xrpld/app/misc/Manifest.h:70-77,133-141",
+    "status": "MEASURED"
+  },
+  {
+    "domain": "validator",
+    "id": "C11",
+    "label": "OBSERVED",
+    "measurement": "Low/high watermarks 50%/80% of a flag period, max 25% of UNL listed. Read at the pinned commit; not separately simulated.",
+    "name": "negative UNL watermarks and 25% cap",
+    "source": "src/xrpld/app/misc/NegativeUNLVote.h:50-78",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "validator",
+    "id": "C12",
+    "label": "OBSERVED",
+    "measurement": "Agreement threshold and gradual application read at the pinned commit; not separately simulated.",
+    "name": "validator exclusion (67% agreement, one change per 10 ledgers)",
+    "source": "docs/Exclusions.md:5,41",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "fee-treasury",
+    "id": "C13",
+    "label": "OBSERVED",
+    "measurement": "Modal-value rule and trusted-only ballots read at the pinned commit. Split-ballot behaviour is not re-simulated in this pack, so coverage is partial.",
+    "name": "fee vote: trusted-only, most-voted value in [current,target]",
+    "source": "src/xrpld/app/misc/FeeVoteImpl.cpp:69-86,195-243",
+    "status": "PARTIAL"
+  },
+  {
+    "domain": "fee-treasury",
+    "id": "C14",
+    "label": "OBSERVED",
+    "measurement": "Destruction chain asserted by scripts/pinned_checks.py; validator-reward hits=0. Source-level only; no live transaction was run.",
+    "name": "fee burn, no validator subsidy",
+    "source": "src/xrpld/app/tx/detail/Transactor.cpp:445,1415-1420; src/xrpld/app/tx/detail/ApplyContext.h:128-132; src/xrpld/app/ledger/Ledger.h:232-236",
+    "status": "PASS"
+  },
+  {
+    "domain": "fee-treasury",
+    "id": "C15",
+    "label": "OBSERVED",
+    "measurement": "treasury term hits=0 over the searched trees (outputs/pinned-checks.log). Absence is bounded to those trees.",
+    "name": "treasury control",
+    "source": "absence: 0 hits in src/, include/, docs/",
+    "status": "MEASURED-ABSENT"
+  },
+  {
+    "domain": "upgrade-rollback",
+    "id": "C16",
+    "label": "OBSERVED",
+    "measurement": "Validators deploy sequentially to maintain quorum during rolling restarts. Read at the pinned commit.",
+    "name": "sequential validator rollout (max-parallel 1)",
+    "source": "docs/DeploymentWorkflows.md:85",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "upgrade-rollback",
+    "id": "C17",
+    "label": "OBSERVED",
+    "measurement": "Unsupported enabled amendment sets amendment-blocked state. Read at the pinned commit; blocked-validator dynamics not simulated in this pack.",
+    "name": "amendment-blocked enforcement for unsupported amendments",
+    "source": "src/xrpld/app/tx/detail/Change.cpp:355-371",
+    "status": "OBSERVED"
+  },
+  {
+    "domain": "upgrade-rollback",
+    "id": "C18",
+    "label": "OBSERVED",
+    "measurement": "Disable-path hits in production source=0; one-way switch comment present. Binary/image rollback exists and is not amendment rollback.",
+    "name": "amendment rollback",
+    "source": "src/xrpld/app/misc/detail/AmendmentTable.cpp:297-302,761-770; docs/RELEASE.md:79-87 (binary rollback only)",
+    "status": "MEASURED-ABSENT"
+  }
+]

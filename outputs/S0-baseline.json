@@ -1,0 +1,43 @@
+{
+  "duration_days": 16,
+  "enabled": true,
+  "enabled_day": 14.0089,
+  "final_online": 35,
+  "final_quorum": 24,
+  "final_support": 30,
+  "final_threshold": 23,
+  "final_unl": 35,
+  "flag_ledgers": 1352,
+  "held_days_at_each_loss": [],
+  "label": "SIMULATED",
+  "ledgers_missed": 0,
+  "ledgers_validated": 346112,
+  "majority_gains": 1,
+  "majority_losses": 0,
+  "manifest_revocations": 0,
+  "manifest_rotations": 0,
+  "min_quorum_margin": 11,
+  "rollback_attempts": 0,
+  "rollback_failures": 0,
+  "scenario_id": "S0-baseline",
+  "title": "Baseline: full governance stack under normal conditions",
+  "trace": [
+    {
+      "day": 0.0,
+      "event": "majority_gained",
+      "support": 30,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 14.0089,
+      "event": "enabled",
+      "support": 30,
+      "support_fraction_of_unl": 0.8571,
+      "threshold": 23,
+      "trusted_validations": 35
+    }
+  ],
+  "unvetoes": 0,
+  "vetoes": 0
+}

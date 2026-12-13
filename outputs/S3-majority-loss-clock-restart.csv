@@ -1,0 +1,2 @@
+scenario_id,title,label,duration_days,flag_ledgers,ledgers_validated,ledgers_missed,final_unl,final_online,final_support,final_threshold,final_quorum,min_quorum_margin,majority_gains,majority_losses,held_days_at_each_loss,enabled,enabled_day,vetoes,unvetoes,manifest_rotations,manifest_revocations,rollback_attempts,rollback_failures
+S3-majority-loss-clock-restart,Majority-loss clock restart: a short dip forfeits 12 banked days,SIMULATED,30,2533,648448,0,35,35,30,23,24,11,2,1,[12.0059],True,26.1096,0,0,0,0,0,0

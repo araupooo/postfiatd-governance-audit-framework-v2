@@ -1,0 +1,59 @@
+{
+  "duration_days": 16,
+  "enabled": true,
+  "enabled_day": 14.0089,
+  "final_online": 34,
+  "final_quorum": 23,
+  "final_support": 27,
+  "final_threshold": 22,
+  "final_unl": 34,
+  "flag_ledgers": 1352,
+  "held_days_at_each_loss": [],
+  "label": "SIMULATED",
+  "ledgers_missed": 0,
+  "ledgers_validated": 346112,
+  "majority_gains": 1,
+  "majority_losses": 0,
+  "manifest_revocations": 1,
+  "manifest_rotations": 1,
+  "min_quorum_margin": 11,
+  "rollback_attempts": 0,
+  "rollback_failures": 0,
+  "scenario_id": "S4-compromised-validator-key",
+  "title": "Compromised validator key: rotation recovers, revocation removes",
+  "trace": [
+    {
+      "day": 0.0,
+      "event": "majority_gained",
+      "support": 28,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 2.003,
+      "event": "manifest_rotation",
+      "note": "ephemeral signing key rotated",
+      "online": 35,
+      "support": 28,
+      "unl": 35
+    },
+    {
+      "day": 5.0015,
+      "event": "manifest_revocation",
+      "note": "master key revoked; validator removed from UNL",
+      "online": 34,
+      "support": 27,
+      "unl": 34
+    },
+    {
+      "day": 14.0089,
+      "event": "enabled",
+      "support": 27,
+      "support_fraction_of_unl": 0.7941,
+      "threshold": 22,
+      "trusted_validations": 34
+    }
+  ],
+  "unvetoes": 0,
+  "vetoes": 0
+}

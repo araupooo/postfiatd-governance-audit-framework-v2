@@ -1,0 +1,51 @@
+{
+  "duration_days": 18,
+  "enabled": true,
+  "enabled_day": 15.0163,
+  "final_online": 27,
+  "final_quorum": 24,
+  "final_support": 23,
+  "final_threshold": 18,
+  "final_unl": 35,
+  "flag_ledgers": 1520,
+  "held_days_at_each_loss": [],
+  "label": "SIMULATED",
+  "ledgers_missed": 0,
+  "ledgers_validated": 389120,
+  "majority_gains": 1,
+  "majority_losses": 0,
+  "manifest_revocations": 0,
+  "manifest_rotations": 0,
+  "min_quorum_margin": 3,
+  "rollback_attempts": 0,
+  "rollback_failures": 0,
+  "scenario_id": "S1-quorum-minority-enablement",
+  "title": "Quorum maintained, minority of the UNL enables an amendment",
+  "trace": [
+    {
+      "day": 1.0074,
+      "event": "online",
+      "note": "8 non-supporting validators offline; quorum 24 still met",
+      "online": 27,
+      "support": 23,
+      "unl": 35
+    },
+    {
+      "day": 1.0074,
+      "event": "majority_gained",
+      "support": 23,
+      "threshold": 18,
+      "trusted_validations": 27
+    },
+    {
+      "day": 15.0163,
+      "event": "enabled",
+      "support": 23,
+      "support_fraction_of_unl": 0.6571,
+      "threshold": 18,
+      "trusted_validations": 27
+    }
+  ],
+  "unvetoes": 0,
+  "vetoes": 0
+}

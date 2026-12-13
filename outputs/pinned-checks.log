@@ -1,0 +1,14 @@
+pinned_commit=0085a1ff885d6a446369cf73a4430f75af22be55
+C14 src/xrpld/app/tx/detail/Transactor.cpp:445 needle='Transactor::payFee' found=True
+C14 src/xrpld/app/tx/detail/Transactor.cpp:1420 needle='ctx_.destroyXRP(fee)' found=True
+C14 src/xrpld/app/tx/detail/ApplyContext.h:131 needle='view_->rawDestroyXRP(fee)' found=True
+C14 src/xrpld/app/ledger/Ledger.h:235 needle='info_.drops -= fee' found=True
+C14 validator-reward/block-reward/coinbase hits=0 files_scanned=1429
+C14 fee burn verdict=PASS
+C15 treasury/sfTreasury/treasuryAccount hits=0 files_scanned=1485 scope=src,include,docs
+C15 treasury verdict=MEASURED-ABSENT
+C18 disable-path hits=0 files_scanned=1041 scope=src,include excluding tests
+C18 one-way-switch comment present=True (AmendmentTable.cpp:297-302)
+C18 amendment rollback verdict=MEASURED-ABSENT
+C18 note: binary/image rollback (docs/RELEASE.md:79-87) and test-only disableFeature helpers are not amendment rollback
+result_json={"C14_fee_burn": "PASS", "C15_treasury": "MEASURED-ABSENT", "C18_amendment_rollback": "MEASURED-ABSENT", "counts": {"disable_path_hits": 0, "treasury_hits": 0, "validator_reward_hits": 0}, "files_scanned": 1485, "label": "OBSERVED", "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"}

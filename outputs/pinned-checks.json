@@ -1,0 +1,13 @@
+{
+  "C14_fee_burn": "PASS",
+  "C15_treasury": "MEASURED-ABSENT",
+  "C18_amendment_rollback": "MEASURED-ABSENT",
+  "counts": {
+    "disable_path_hits": 0,
+    "treasury_hits": 0,
+    "validator_reward_hits": 0
+  },
+  "files_scanned": 1485,
+  "label": "OBSERVED",
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}

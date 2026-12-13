@@ -1,0 +1,2 @@
+scenario_id,title,label,duration_days,flag_ledgers,ledgers_validated,ledgers_missed,final_unl,final_online,final_support,final_threshold,final_quorum,min_quorum_margin,majority_gains,majority_losses,held_days_at_each_loss,enabled,enabled_day,vetoes,unvetoes,manifest_rotations,manifest_revocations,rollback_attempts,rollback_failures
+S4-compromised-validator-key,"Compromised validator key: rotation recovers, revocation removes",SIMULATED,16,1352,346112,0,34,34,27,22,23,11,1,0,[],True,14.0089,0,0,1,1,0,0

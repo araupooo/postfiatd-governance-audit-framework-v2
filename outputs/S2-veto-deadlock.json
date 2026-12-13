@@ -1,0 +1,60 @@
+{
+  "duration_days": 21,
+  "enabled": false,
+  "enabled_day": null,
+  "final_online": 35,
+  "final_quorum": 24,
+  "final_support": 19,
+  "final_threshold": 23,
+  "final_unl": 35,
+  "flag_ledgers": 1773,
+  "held_days_at_each_loss": [
+    3.0104
+  ],
+  "label": "SIMULATED",
+  "ledgers_missed": 0,
+  "ledgers_validated": 453888,
+  "majority_gains": 1,
+  "majority_losses": 1,
+  "manifest_revocations": 0,
+  "manifest_rotations": 0,
+  "min_quorum_margin": 11,
+  "rollback_attempts": 0,
+  "rollback_failures": 0,
+  "scenario_id": "S2-veto-deadlock",
+  "title": "Veto deadlock: 12 vetoes stall an amendment with 30/35 support",
+  "trace": [
+    {
+      "day": 0.0,
+      "event": "majority_gained",
+      "support": 30,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 3.0104,
+      "event": "veto",
+      "note": "12 validators veto",
+      "online": 35,
+      "support": 18,
+      "unl": 35
+    },
+    {
+      "day": 3.0104,
+      "event": "majority_lost",
+      "support": 18,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 10.003,
+      "event": "unveto",
+      "note": "one validator un-vetoes",
+      "online": 35,
+      "support": 19,
+      "unl": 35
+    }
+  ],
+  "unvetoes": 1,
+  "vetoes": 12
+}

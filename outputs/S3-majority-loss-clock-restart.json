@@ -1,0 +1,75 @@
+{
+  "duration_days": 30,
+  "enabled": true,
+  "enabled_day": 26.1096,
+  "final_online": 35,
+  "final_quorum": 24,
+  "final_support": 30,
+  "final_threshold": 23,
+  "final_unl": 35,
+  "flag_ledgers": 2533,
+  "held_days_at_each_loss": [
+    12.0059
+  ],
+  "label": "SIMULATED",
+  "ledgers_missed": 0,
+  "ledgers_validated": 648448,
+  "majority_gains": 2,
+  "majority_losses": 1,
+  "manifest_revocations": 0,
+  "manifest_rotations": 0,
+  "min_quorum_margin": 11,
+  "rollback_attempts": 0,
+  "rollback_failures": 0,
+  "scenario_id": "S3-majority-loss-clock-restart",
+  "title": "Majority-loss clock restart: a short dip forfeits 12 banked days",
+  "trace": [
+    {
+      "day": 0.0,
+      "event": "majority_gained",
+      "support": 30,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 12.0059,
+      "event": "support",
+      "note": "support dip below threshold",
+      "online": 35,
+      "support": 22,
+      "unl": 35
+    },
+    {
+      "day": 12.0059,
+      "event": "majority_lost",
+      "support": 22,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 12.1007,
+      "event": "support",
+      "note": "support restored",
+      "online": 35,
+      "support": 30,
+      "unl": 35
+    },
+    {
+      "day": 12.1007,
+      "event": "majority_gained",
+      "support": 30,
+      "threshold": 23,
+      "trusted_validations": 35
+    },
+    {
+      "day": 26.1096,
+      "event": "enabled",
+      "support": 30,
+      "support_fraction_of_unl": 0.8571,
+      "threshold": 23,
+      "trusted_validations": 35
+    }
+  ],
+  "unvetoes": 0,
+  "vetoes": 0
+}

@@ -1,0 +1,2 @@
+scenario_id,title,label,duration_days,flag_ledgers,ledgers_validated,ledgers_missed,final_unl,final_online,final_support,final_threshold,final_quorum,min_quorum_margin,majority_gains,majority_losses,held_days_at_each_loss,enabled,enabled_day,vetoes,unvetoes,manifest_rotations,manifest_revocations,rollback_attempts,rollback_failures
+S2-veto-deadlock,Veto deadlock: 12 vetoes stall an amendment with 30/35 support,SIMULATED,21,1773,453888,0,35,35,19,23,24,11,1,1,[3.0104],False,,12,1,0,0,0,0

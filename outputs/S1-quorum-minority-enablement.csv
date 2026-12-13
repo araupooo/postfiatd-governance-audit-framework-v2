@@ -1,0 +1,2 @@
+scenario_id,title,label,duration_days,flag_ledgers,ledgers_validated,ledgers_missed,final_unl,final_online,final_support,final_threshold,final_quorum,min_quorum_margin,majority_gains,majority_losses,held_days_at_each_loss,enabled,enabled_day,vetoes,unvetoes,manifest_rotations,manifest_revocations,rollback_attempts,rollback_failures
+S1-quorum-minority-enablement,"Quorum maintained, minority of the UNL enables an amendment",SIMULATED,18,1520,389120,0,35,27,23,18,24,3,1,0,[],True,15.0163,0,0,0,0,0,0

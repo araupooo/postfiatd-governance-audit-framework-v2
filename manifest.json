@@ -1,0 +1,202 @@
+{
+  "file_count": 39,
+  "files": [
+    {
+      "bytes": 476,
+      "path": ".github/workflows/ci.yml",
+      "sha256": "90e9689d2c0ac780f39a1bc1d5a43165ee61df591c806d597cd2a568c8f02b21"
+    },
+    {
+      "bytes": 51,
+      "path": ".gitignore",
+      "sha256": "f9603133f28bdb5a0dad88056e134fa51ef061ef20c5d2e69371edf6cc4ba446"
+    },
+    {
+      "bytes": 4390,
+      "path": "README.md",
+      "sha256": "6a7898b6e28327b4abd53117db8aa6c4e9915b7e055d497eecb6da17478d672a"
+    },
+    {
+      "bytes": 6543,
+      "path": "docs/claim-evidence-index.md",
+      "sha256": "decb0c7abae72529dfe00c10878be2c7a5562444167a94176dcaedc9db7ae630"
+    },
+    {
+      "bytes": 5037,
+      "path": "docs/control-inventory.md",
+      "sha256": "896efd5a6b206dcbaf37a8f4d469820851c039668fd946ae080968c60e0cd4ed"
+    },
+    {
+      "bytes": 5196,
+      "path": "docs/findings-report.md",
+      "sha256": "4e2336b6d322cb6c37b4b7402d39c899fa580f0057dd08d5b58b9d1befa83a8f"
+    },
+    {
+      "bytes": 3250,
+      "path": "docs/integration-decision-record.md",
+      "sha256": "29e1472a6e71f1f582c3276971f129a3b5fa755442cc0fe0ed51b7f4a0ded233"
+    },
+    {
+      "bytes": 2772,
+      "path": "docs/methodology.md",
+      "sha256": "df75aaeab63d5a5033da578cc511b038d927b70c1363dc139115341ad0896589"
+    },
+    {
+      "bytes": 479,
+      "path": "outputs/S0-baseline.csv",
+      "sha256": "d2997a40ced6e830ce4d33e07f2b817a45c9c7c14cf12c39f4ab3235e2db2be9"
+    },
+    {
+      "bytes": 968,
+      "path": "outputs/S0-baseline.json",
+      "sha256": "14dfb4c5501b2da844ce4078fbcff65d37fdc629e775333da3c569d065b63670"
+    },
+    {
+      "bytes": 502,
+      "path": "outputs/S1-quorum-minority-enablement.csv",
+      "sha256": "79b3d8a000505e7fd5dc5e294a6c643813f92224e4f13c425f188376728d4ded"
+    },
+    {
+      "bytes": 1182,
+      "path": "outputs/S1-quorum-minority-enablement.json",
+      "sha256": "01c39b7ace6501dc528c7de4fee0022964fefab82f6448a5268f77b3e26bd027"
+    },
+    {
+      "bytes": 492,
+      "path": "outputs/S2-veto-deadlock.csv",
+      "sha256": "358080474baa5e4a527ce86c0305ab852d2476a229f4de55318e1624976078b4"
+    },
+    {
+      "bytes": 1264,
+      "path": "outputs/S2-veto-deadlock.json",
+      "sha256": "04d211d77b4e980f4c5fbe0a305df7b2888d6082229102b5e75448e22612facc"
+    },
+    {
+      "bytes": 514,
+      "path": "outputs/S3-majority-loss-clock-restart.csv",
+      "sha256": "8e801400b51133c90c6ebf74016051cb102ffccbf728aaf5f2872b226222cbc9"
+    },
+    {
+      "bytes": 1614,
+      "path": "outputs/S3-majority-loss-clock-restart.json",
+      "sha256": "e5b223787349d3381576442c39ac627f0c74f6914f22ce0f8f17ab8954973252"
+    },
+    {
+      "bytes": 507,
+      "path": "outputs/S4-compromised-validator-key.csv",
+      "sha256": "4b5b650290053ad3fb1c2c7b4e6dc9f3d21ff2196e8685ed3cbc69857012d15c"
+    },
+    {
+      "bytes": 1360,
+      "path": "outputs/S4-compromised-validator-key.json",
+      "sha256": "5281beb924cc185758e8cf44af188a68de42624d9c456f4e9095f28065311eb8"
+    },
+    {
+      "bytes": 4815,
+      "path": "outputs/controls.csv",
+      "sha256": "86e5accbcde729d8e75769f83f68b5d786c317fb526485b4cb866b5710453738"
+    },
+    {
+      "bytes": 7102,
+      "path": "outputs/controls.json",
+      "sha256": "08b4f7234488b80867af714c398a7eff0915f1b22fc62e790ef7bb24463fd4a0"
+    },
+    {
+      "bytes": 2031,
+      "path": "outputs/matrix.csv",
+      "sha256": "e621d99abce37566af91546f44571f408609f65caccfc2fb1c061deca621578d"
+    },
+    {
+      "bytes": 3204,
+      "path": "outputs/matrix.json",
+      "sha256": "294213b52314979daf8138b76539d1b2b4d5282953409f0cec3368d7fb33a174"
+    },
+    {
+      "bytes": 326,
+      "path": "outputs/pinned-checks.json",
+      "sha256": "b17d8208020d769ad25a0b3c182ca0eb246c795abee7a2b912605240e8a5197c"
+    },
+    {
+      "bytes": 1240,
+      "path": "outputs/pinned-checks.log",
+      "sha256": "647d642ace16d7163a8163b5bdc7c3af08493acf34a434c38396b25a5c2e1d77"
+    },
+    {
+      "bytes": 15996,
+      "path": "outputs/pinned-inventory.json",
+      "sha256": "4f36795b26696531ad6da93f9abdd82e4df9e3c0d0fbc5054f542404a23418c0"
+    },
+    {
+      "bytes": 401,
+      "path": "scenarios/S0-baseline.json",
+      "sha256": "2811ea1d280ca484b3ca876196ee57374a410fac11ababb74d6ed8bb1c023032"
+    },
+    {
+      "bytes": 727,
+      "path": "scenarios/S1-quorum-minority-enablement.json",
+      "sha256": "cf75319963d3cb374a451d0087d5ca4878349dce7dbc4dea0deb726e085a2de0"
+    },
+    {
+      "bytes": 752,
+      "path": "scenarios/S2-veto-deadlock.json",
+      "sha256": "c500f8002614705044116f05741853f7261a326bc2a839c1ed4429ab4348b0d6"
+    },
+    {
+      "bytes": 747,
+      "path": "scenarios/S3-majority-loss-clock-restart.json",
+      "sha256": "e22ffa17fd0f9338930bc5c5dac67cc83553f0f4d471c8ab26226b1df39aa69a"
+    },
+    {
+      "bytes": 1052,
+      "path": "scenarios/S4-compromised-validator-key.json",
+      "sha256": "43c8fc3313dda4758503154a34d79a208469196f7e6817586aa8b637b98b20c2"
+    },
+    {
+      "bytes": 7827,
+      "path": "scripts/build_controls.py",
+      "sha256": "ad0c17efbb1c415bd262b3889f2fb1bdcf1db5cc11f49acb45ce480621463c76"
+    },
+    {
+      "bytes": 2993,
+      "path": "scripts/ci_check.py",
+      "sha256": "e5d68a6c305dc4bea56c627b296ea955481fcd7ef6012c3abc813d924658f4e0"
+    },
+    {
+      "bytes": 1779,
+      "path": "scripts/make_manifest.py",
+      "sha256": "cb1a3b318638d110ec9473f28df16f745d5b74b1439e348cef8429b35a1ae0be"
+    },
+    {
+      "bytes": 2154,
+      "path": "scripts/make_transcript.py",
+      "sha256": "4caa77070073e4d8e3b3dc4540998d7596a6805a57f35ec20d29f57f97e21b36"
+    },
+    {
+      "bytes": 4637,
+      "path": "scripts/pinned_checks.py",
+      "sha256": "1be9bd0d157c8fc8ad7d08a17af20681fc18877c1dc4493a5d088625faccf9f3"
+    },
+    {
+      "bytes": 5684,
+      "path": "scripts/pinned_inventory.py",
+      "sha256": "06512fea0cdfae95206f6129f2e34440888fca7b1d6ca8793a1610a57020859e"
+    },
+    {
+      "bytes": 346,
+      "path": "scripts/run_all.sh",
+      "sha256": "a59e665e868c76ea106c1b2b0b527c368ac8b510f98b4b44d3ba35b5831fc15b"
+    },
+    {
+      "bytes": 7472,
+      "path": "scripts/simulator.py",
+      "sha256": "ad8d47949ccc34f50ecf08f4b0daaeed81adfa2ca66109545dde6cdf5d1abcb7"
+    },
+    {
+      "bytes": 1199,
+      "path": "scripts/verify_digests.py",
+      "sha256": "4bd3c97afa535aa0eadb705eb715f3fbbd0c62f16bab01f46c52374a81afb3ed"
+    }
+  ],
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "primary_digest": "e670059b22d9eae6764863b546c8fa7f84b675891af04ae6125ce638cb81ff3b"
+}
